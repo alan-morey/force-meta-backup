@@ -573,6 +573,7 @@ class StandardValueSetRegistry {
         'SContributionSumCategory',
         'Scope3CrbnFtprntStage',
         'ScorecardMetricCategory',
+        'SecurityClassification', // Not listed on documentation page
         'ServiceAppointmentStatus',
         'ServiceContractApprovalStatus',
         'ServicePlanTemplateStatus',
